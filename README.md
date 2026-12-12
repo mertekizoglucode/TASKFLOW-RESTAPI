@@ -69,12 +69,16 @@ TASKFLOW/
 
 ## Kurulum
 
-Projeyi bilgisayarıma indirdikten sonra terminal üzerinden proje klasörüne geçerek gerekli paketleri yükledim.
-
-Projeyi kendi bilgisayarında çalıştırmak isteyenler de aşağıdaki komutları kullanabilir.
+Projeyi kendi bilgisayarınızda çalıştırmak için öncelikle repoyu klonlayabilir veya ZIP olarak indirebilirsiniz:
 
 ```bash
+git clone <repo-url>
 cd TASKFLOW
+```
+
+Ardından proje için gerekli bağımlılıkları yükleyin:
+
+```bash
 npm install
 ```
 
